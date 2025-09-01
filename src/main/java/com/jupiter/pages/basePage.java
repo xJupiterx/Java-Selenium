@@ -34,7 +34,7 @@ public class basePage {
             }
     }
     public String getText(By locator) {
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10)); // make sure 'driver' is available
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10)); 
 
         try {
             String text = wait.until(ExpectedConditions.visibilityOfElementLocated(locator)).getText();

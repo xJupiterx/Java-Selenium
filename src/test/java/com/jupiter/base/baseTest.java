@@ -9,6 +9,8 @@ import org.openqa.selenium.chrome.ChromeOptions;
 
 public class baseTest {
     protected WebDriver driver;
+    String url1 = "https://www.saucedemo.com/";
+    String url2 = "https://www.w3schools.com/html/html_tables.asp";
 
     @BeforeClass
     public void setUp() {
@@ -24,7 +26,7 @@ public class baseTest {
         driver = new ChromeDriver(options);
 
         // Navigate to the site
-        driver.get("https://www.saucedemo.com/");
+        driver.get(url2);
     }
     // @AfterClass
     // public void tearDown() {
